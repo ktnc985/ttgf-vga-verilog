@@ -13,7 +13,7 @@ VGA Logo template project
 
 ## How to test
 
-Explain how to use your project
+Run test.py
 
 ## External hardware
 
