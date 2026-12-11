@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-VGA Logo template project
+VGA cicles template project
 
 ## How to test
 
